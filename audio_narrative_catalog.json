@@ -379,6 +379,22 @@
                 }
               ],
               "filename": "c892b492-da23-a892-67fb-6f26fa85e596"
+            },
+            {
+              "id": "studio_batch_d4df20f500d8490d/track_01_batch_story/1",
+              "model": "ACE-Step 1.5 · LM+SFT",
+              "timestamp": 1795379750.897894,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_d4df20f500d8490d/track_01_batch_story/26ee2fdf-7e26-86ad-5ab7-8ca3fb20fab5.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_d4df20f500d8490d/track_01_batch_story/26ee2fdf-7e26-86ad-5ab7-8ca3fb20fab5.flac"
+                }
+              ],
+              "filename": "26ee2fdf-7e26-86ad-5ab7-8ca3fb20fab5"
             }
           ]
         },
@@ -435,6 +451,22 @@
                 }
               ],
               "filename": "592bff80-234d-cda0-0c58-4a0181a73ccb"
+            },
+            {
+              "id": "studio_batch_d4df20f500d8490d/track_02_the_festival_of_the_full_moon/1",
+              "model": "ACE-Step 1.5 · LM+SFT",
+              "timestamp": 1795379750.897894,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_d4df20f500d8490d/track_02_the_festival_of_the_full_moon/31070dee-5a62-4ad1-afee-a51023e688f0.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_d4df20f500d8490d/track_02_the_festival_of_the_full_moon/31070dee-5a62-4ad1-afee-a51023e688f0.flac"
+                }
+              ],
+              "filename": "31070dee-5a62-4ad1-afee-a51023e688f0"
             }
           ]
         },
@@ -491,6 +523,22 @@
                 }
               ],
               "filename": "47576e59-ff50-2fa5-071d-4c2ae2895ab5"
+            },
+            {
+              "id": "studio_batch_d4df20f500d8490d/track_03_the_moon_above_the_golden_afternoon/1",
+              "model": "ACE-Step 1.5 · LM+SFT",
+              "timestamp": 1795379750.897894,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_d4df20f500d8490d/track_03_the_moon_above_the_golden_afternoon/c572ab7b-9022-d11c-9ed5-a16e0756d087.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_d4df20f500d8490d/track_03_the_moon_above_the_golden_afternoon/c572ab7b-9022-d11c-9ed5-a16e0756d087.flac"
+                }
+              ],
+              "filename": "c572ab7b-9022-d11c-9ed5-a16e0756d087"
             }
           ]
         },
@@ -547,6 +595,22 @@
                 }
               ],
               "filename": "4cd2ee79-250b-c5fe-989a-34e74e8700f6"
+            },
+            {
+              "id": "studio_batch_d4df20f500d8490d/track_04_the_crescent_between_the_branches/1",
+              "model": "ACE-Step 1.5 · LM+SFT",
+              "timestamp": 1795379750.897894,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_d4df20f500d8490d/track_04_the_crescent_between_the_branches/7a61c07f-e754-422d-004e-b2bf830b7e3a.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_d4df20f500d8490d/track_04_the_crescent_between_the_branches/7a61c07f-e754-422d-004e-b2bf830b7e3a.flac"
+                }
+              ],
+              "filename": "7a61c07f-e754-422d-004e-b2bf830b7e3a"
             }
           ]
         },
@@ -603,6 +667,22 @@
                 }
               ],
               "filename": "1f38feda-779c-8131-8b77-7469873a3beb"
+            },
+            {
+              "id": "studio_batch_d4df20f500d8490d/track_05_the_rabbits_dance_with_the_wind/1",
+              "model": "ACE-Step 1.5 · LM+SFT",
+              "timestamp": 1795379750.897894,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_d4df20f500d8490d/track_05_the_rabbits_dance_with_the_wind/3da5a53c-9f5f-fe2b-0f49-a5c4db1290b5.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_d4df20f500d8490d/track_05_the_rabbits_dance_with_the_wind/3da5a53c-9f5f-fe2b-0f49-a5c4db1290b5.flac"
+                }
+              ],
+              "filename": "3da5a53c-9f5f-fe2b-0f49-a5c4db1290b5"
             }
           ]
         },
@@ -659,6 +739,22 @@
                 }
               ],
               "filename": "9c558337-e64b-826e-9dd3-2c86a3707996"
+            },
+            {
+              "id": "studio_batch_d4df20f500d8490d/track_06_the_pale_moon_of_november/1",
+              "model": "ACE-Step 1.5 · LM+SFT",
+              "timestamp": 1795379750.897894,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_d4df20f500d8490d/track_06_the_pale_moon_of_november/38227bb9-1537-2ed1-0be6-f4da3aa36176.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_d4df20f500d8490d/track_06_the_pale_moon_of_november/38227bb9-1537-2ed1-0be6-f4da3aa36176.flac"
+                }
+              ],
+              "filename": "38227bb9-1537-2ed1-0be6-f4da3aa36176"
             }
           ]
         },
@@ -715,6 +811,22 @@
                 }
               ],
               "filename": "543097b2-eeaf-4590-3740-4c71dbc2efea"
+            },
+            {
+              "id": "studio_batch_d4df20f500d8490d/track_07_dancing_among_the_bare_trees/1",
+              "model": "ACE-Step 1.5 · LM+SFT",
+              "timestamp": 1795379750.897894,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_d4df20f500d8490d/track_07_dancing_among_the_bare_trees/f2e58e52-607d-fe28-2247-7b23abdc7568.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_d4df20f500d8490d/track_07_dancing_among_the_bare_trees/f2e58e52-607d-fe28-2247-7b23abdc7568.flac"
+                }
+              ],
+              "filename": "f2e58e52-607d-fe28-2247-7b23abdc7568"
             }
           ]
         },
@@ -771,6 +883,22 @@
                 }
               ],
               "filename": "cce8bc3c-d796-21f1-4036-57f2c05b06e3"
+            },
+            {
+              "id": "studio_batch_d4df20f500d8490d/track_08_the_first_full_moon_on_snow/1",
+              "model": "ACE-Step 1.5 · LM+SFT",
+              "timestamp": 1795379750.897894,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_d4df20f500d8490d/track_08_the_first_full_moon_on_snow/8cc0468c-a9cf-e27a-dbd1-bec9a97810fe.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_d4df20f500d8490d/track_08_the_first_full_moon_on_snow/8cc0468c-a9cf-e27a-dbd1-bec9a97810fe.flac"
+                }
+              ],
+              "filename": "8cc0468c-a9cf-e27a-dbd1-bec9a97810fe"
             }
           ]
         }
