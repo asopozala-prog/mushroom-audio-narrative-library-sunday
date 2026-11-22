@@ -320,6 +320,461 @@
           ]
         }
       ]
+    },
+    {
+      "id": "seven_dances_for_the_changing_moon",
+      "title": "Seven Dances For The Changing Moon",
+      "description": "In the middle of autumn, beneath the great full moon of the Moon Festival, a large family of wild rabbits gathers to dance among the brilliantly colored leaves. They love the moon so deeply that they decide to dance for it every day, even as its shape and place in the sky change. Sometimes the moon shines above them at night, sometimes it appears pale against the blue afternoon, and sometimes it is only a slender crescent above the trees. As the weeks pass, the rabbits continue dancing through golden afternoons, windy evenings, bare November forests, and the first cold mornings of winter. Their dances change with the light, the weather, and the gradual disappearance of autumn, but their devotion to the moon remains unchanged. Finally, beneath a new full moon shining over the first snow, the rabbits dance again, their small feet moving across the white earth where the autumn leaves once lay.",
+      "scenes": [
+        {
+          "id": "seven_dances_for_the_changing_moon/track_01_batch_story/e7c00831f3b6e61f",
+          "title": "Track 01 Batch Story",
+          "order": 1,
+          "prompt": "In the middle of autumn, beneath the great full moon of the Moon Festival, a large family of wild rabbits gathers to dance among the brilliantly colored leaves. They love the moon so deeply that they decide to dance for it every day, even as its shape and place in the sky change. Sometimes the moon shines above them at night, sometimes it appears pale against the blue afternoon, and sometimes it is only a slender crescent above the trees. As the weeks pass, the rabbits continue dancing through golden afternoons, windy evenings, bare November forests, and the first cold mornings of winter. Their dances change with the light, the weather, and the gradual disappearance of autumn, but their devotion to the moon remains unchanged. Finally, beneath a new full moon shining over the first snow, the rabbits dance again, their small feet moving across the white earth where the autumn leaves once lay.",
+          "recordings": [
+            {
+              "id": "studio_batch_36ff92db3ce04890/track_01_batch_story/1",
+              "model": "ACE-Step 1.5 · Turbo",
+              "timestamp": 1795356516.372038,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_36ff92db3ce04890/track_01_batch_story/6e33d90a-0cb2-1c53-73b9-c7a47d13b52a.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_36ff92db3ce04890/track_01_batch_story/6e33d90a-0cb2-1c53-73b9-c7a47d13b52a.flac"
+                }
+              ],
+              "filename": "6e33d90a-0cb2-1c53-73b9-c7a47d13b52a"
+            },
+            {
+              "id": "studio_batch_36ff92db3ce04890/track_01_batch_story/2",
+              "model": "ACE-Step 1.5 · Turbo",
+              "timestamp": 1795356516.372038,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_36ff92db3ce04890/track_01_batch_story/07e26578-da74-c8bb-2b59-23ff4a233db4.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_36ff92db3ce04890/track_01_batch_story/07e26578-da74-c8bb-2b59-23ff4a233db4.flac"
+                }
+              ],
+              "filename": "07e26578-da74-c8bb-2b59-23ff4a233db4"
+            },
+            {
+              "id": "studio_batch_36ff92db3ce04890/track_01_batch_story/3",
+              "model": "ACE-Step 1.5 · Turbo",
+              "timestamp": 1795356516.372038,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_36ff92db3ce04890/track_01_batch_story/c892b492-da23-a892-67fb-6f26fa85e596.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_36ff92db3ce04890/track_01_batch_story/c892b492-da23-a892-67fb-6f26fa85e596.flac"
+                }
+              ],
+              "filename": "c892b492-da23-a892-67fb-6f26fa85e596"
+            }
+          ]
+        },
+        {
+          "id": "seven_dances_for_the_changing_moon/track_02_the_festival_of_the_full_moon/93bd2e560bb9661c",
+          "title": "Track 02 The Festival Of The Full Moon",
+          "order": 2,
+          "prompt": "Spiritual organic ambient dance instrumental, 88 BPM, 4/4, D Dorian mode. Airy shakuhachi flute, delicate koto plucks, warm analog synthesizer pads, deep rounded bass and soft frame drums. Flowing pentatonic melody, steady hypnotic electronic pulse, luminous layered textures, gentle celebratory energy, no vocals.",
+          "recordings": [
+            {
+              "id": "studio_batch_36ff92db3ce04890/track_02_the_festival_of_the_full_moon/1",
+              "model": "ACE-Step 1.5 · Turbo",
+              "timestamp": 1795356516.372038,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_36ff92db3ce04890/track_02_the_festival_of_the_full_moon/45e19379-01ec-da85-052f-bef447904fbc.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_36ff92db3ce04890/track_02_the_festival_of_the_full_moon/45e19379-01ec-da85-052f-bef447904fbc.flac"
+                }
+              ],
+              "filename": "45e19379-01ec-da85-052f-bef447904fbc"
+            },
+            {
+              "id": "studio_batch_36ff92db3ce04890/track_02_the_festival_of_the_full_moon/2",
+              "model": "ACE-Step 1.5 · Turbo",
+              "timestamp": 1795356516.372038,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_36ff92db3ce04890/track_02_the_festival_of_the_full_moon/0e9d1375-2604-08fa-dc61-6693759008eb.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_36ff92db3ce04890/track_02_the_festival_of_the_full_moon/0e9d1375-2604-08fa-dc61-6693759008eb.flac"
+                }
+              ],
+              "filename": "0e9d1375-2604-08fa-dc61-6693759008eb"
+            },
+            {
+              "id": "studio_batch_36ff92db3ce04890/track_02_the_festival_of_the_full_moon/3",
+              "model": "ACE-Step 1.5 · Turbo",
+              "timestamp": 1795356516.372038,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_36ff92db3ce04890/track_02_the_festival_of_the_full_moon/592bff80-234d-cda0-0c58-4a0181a73ccb.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_36ff92db3ce04890/track_02_the_festival_of_the_full_moon/592bff80-234d-cda0-0c58-4a0181a73ccb.flac"
+                }
+              ],
+              "filename": "592bff80-234d-cda0-0c58-4a0181a73ccb"
+            }
+          ]
+        },
+        {
+          "id": "seven_dances_for_the_changing_moon/track_03_the_moon_above_the_golden_afternoon/b0b85f0fee4b9952",
+          "title": "Track 03 The Moon Above The Golden Afternoon",
+          "order": 3,
+          "prompt": "Spiritual organic ambient dance instrumental, 88 BPM, 4/4, D Dorian mode. Airy shakuhachi flute, delicate koto plucks, warm analog synthesizer pads, deep rounded bass and soft frame drums. Bright repeating koto melody, gentle syncopated rhythm, soft shimmering harmonics, spacious warm atmosphere, no vocals.",
+          "recordings": [
+            {
+              "id": "studio_batch_36ff92db3ce04890/track_03_the_moon_above_the_golden_afternoon/1",
+              "model": "ACE-Step 1.5 · Turbo",
+              "timestamp": 1795356516.372038,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_36ff92db3ce04890/track_03_the_moon_above_the_golden_afternoon/d0a1c918-6953-f33f-d083-b5ee24bce887.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_36ff92db3ce04890/track_03_the_moon_above_the_golden_afternoon/d0a1c918-6953-f33f-d083-b5ee24bce887.flac"
+                }
+              ],
+              "filename": "d0a1c918-6953-f33f-d083-b5ee24bce887"
+            },
+            {
+              "id": "studio_batch_36ff92db3ce04890/track_03_the_moon_above_the_golden_afternoon/2",
+              "model": "ACE-Step 1.5 · Turbo",
+              "timestamp": 1795356516.372038,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_36ff92db3ce04890/track_03_the_moon_above_the_golden_afternoon/310383ff-b973-552b-2618-c76d8aaa2b20.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_36ff92db3ce04890/track_03_the_moon_above_the_golden_afternoon/310383ff-b973-552b-2618-c76d8aaa2b20.flac"
+                }
+              ],
+              "filename": "310383ff-b973-552b-2618-c76d8aaa2b20"
+            },
+            {
+              "id": "studio_batch_36ff92db3ce04890/track_03_the_moon_above_the_golden_afternoon/3",
+              "model": "ACE-Step 1.5 · Turbo",
+              "timestamp": 1795356516.372038,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_36ff92db3ce04890/track_03_the_moon_above_the_golden_afternoon/47576e59-ff50-2fa5-071d-4c2ae2895ab5.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_36ff92db3ce04890/track_03_the_moon_above_the_golden_afternoon/47576e59-ff50-2fa5-071d-4c2ae2895ab5.flac"
+                }
+              ],
+              "filename": "47576e59-ff50-2fa5-071d-4c2ae2895ab5"
+            }
+          ]
+        },
+        {
+          "id": "seven_dances_for_the_changing_moon/track_04_the_crescent_between_the_branches/707fa1caa0a730d5",
+          "title": "Track 04 The Crescent Between The Branches",
+          "order": 4,
+          "prompt": "Spiritual organic ambient dance instrumental, 88 BPM, 4/4, D Dorian mode. Airy shakuhachi flute, delicate koto plucks, warm analog synthesizer pads, deep rounded bass and soft frame drums. Short questioning flute phrases, sparse plucked responses, steady understated electronic groove, delicate mysterious harmonies, no vocals.",
+          "recordings": [
+            {
+              "id": "studio_batch_36ff92db3ce04890/track_04_the_crescent_between_the_branches/1",
+              "model": "ACE-Step 1.5 · Turbo",
+              "timestamp": 1795356516.372038,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_36ff92db3ce04890/track_04_the_crescent_between_the_branches/58efa230-a9ad-12bd-9e63-4e9415577430.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_36ff92db3ce04890/track_04_the_crescent_between_the_branches/58efa230-a9ad-12bd-9e63-4e9415577430.flac"
+                }
+              ],
+              "filename": "58efa230-a9ad-12bd-9e63-4e9415577430"
+            },
+            {
+              "id": "studio_batch_36ff92db3ce04890/track_04_the_crescent_between_the_branches/2",
+              "model": "ACE-Step 1.5 · Turbo",
+              "timestamp": 1795356516.372038,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_36ff92db3ce04890/track_04_the_crescent_between_the_branches/dd32ffdf-ecb0-ce72-c236-5c2fc57c87ad.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_36ff92db3ce04890/track_04_the_crescent_between_the_branches/dd32ffdf-ecb0-ce72-c236-5c2fc57c87ad.flac"
+                }
+              ],
+              "filename": "dd32ffdf-ecb0-ce72-c236-5c2fc57c87ad"
+            },
+            {
+              "id": "studio_batch_36ff92db3ce04890/track_04_the_crescent_between_the_branches/3",
+              "model": "ACE-Step 1.5 · Turbo",
+              "timestamp": 1795356516.372038,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_36ff92db3ce04890/track_04_the_crescent_between_the_branches/4cd2ee79-250b-c5fe-989a-34e74e8700f6.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_36ff92db3ce04890/track_04_the_crescent_between_the_branches/4cd2ee79-250b-c5fe-989a-34e74e8700f6.flac"
+                }
+              ],
+              "filename": "4cd2ee79-250b-c5fe-989a-34e74e8700f6"
+            }
+          ]
+        },
+        {
+          "id": "seven_dances_for_the_changing_moon/track_05_the_rabbits_dance_with_the_wind/74b91823522f9248",
+          "title": "Track 05 The Rabbits Dance With The Wind",
+          "order": 5,
+          "prompt": "Spiritual organic ambient dance instrumental, 88 BPM, 4/4, D Dorian mode. Airy shakuhachi flute, delicate koto plucks, warm analog synthesizer pads, deep rounded bass and soft frame drums. Animated repeating plucked motifs, flowing flute ornaments, stronger rhythmic accents, gently swirling synthesizer textures, no vocals.",
+          "recordings": [
+            {
+              "id": "studio_batch_36ff92db3ce04890/track_05_the_rabbits_dance_with_the_wind/1",
+              "model": "ACE-Step 1.5 · Turbo",
+              "timestamp": 1795356516.372038,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_36ff92db3ce04890/track_05_the_rabbits_dance_with_the_wind/d28f5a28-a741-bdc0-3ad8-c66050e43f8f.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_36ff92db3ce04890/track_05_the_rabbits_dance_with_the_wind/d28f5a28-a741-bdc0-3ad8-c66050e43f8f.flac"
+                }
+              ],
+              "filename": "d28f5a28-a741-bdc0-3ad8-c66050e43f8f"
+            },
+            {
+              "id": "studio_batch_36ff92db3ce04890/track_05_the_rabbits_dance_with_the_wind/2",
+              "model": "ACE-Step 1.5 · Turbo",
+              "timestamp": 1795356516.372038,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_36ff92db3ce04890/track_05_the_rabbits_dance_with_the_wind/e639753e-fd5b-56da-dd70-f4695f4edc5c.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_36ff92db3ce04890/track_05_the_rabbits_dance_with_the_wind/e639753e-fd5b-56da-dd70-f4695f4edc5c.flac"
+                }
+              ],
+              "filename": "e639753e-fd5b-56da-dd70-f4695f4edc5c"
+            },
+            {
+              "id": "studio_batch_36ff92db3ce04890/track_05_the_rabbits_dance_with_the_wind/3",
+              "model": "ACE-Step 1.5 · Turbo",
+              "timestamp": 1795356516.372038,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_36ff92db3ce04890/track_05_the_rabbits_dance_with_the_wind/1f38feda-779c-8131-8b77-7469873a3beb.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_36ff92db3ce04890/track_05_the_rabbits_dance_with_the_wind/1f38feda-779c-8131-8b77-7469873a3beb.flac"
+                }
+              ],
+              "filename": "1f38feda-779c-8131-8b77-7469873a3beb"
+            }
+          ]
+        },
+        {
+          "id": "seven_dances_for_the_changing_moon/track_06_the_pale_moon_of_november/2c5d73a655391683",
+          "title": "Track 06 The Pale Moon Of November",
+          "order": 6,
+          "prompt": "Spiritual organic ambient dance instrumental, 88 BPM, 4/4, D Dorian mode. Airy shakuhachi flute, delicate koto plucks, warm analog synthesizer pads, deep rounded bass and soft frame drums. Long descending flute melody, restrained koto patterns, steady deep electronic pulse, cool sustained harmonies, spacious melancholic atmosphere, no vocals.",
+          "recordings": [
+            {
+              "id": "studio_batch_36ff92db3ce04890/track_06_the_pale_moon_of_november/1",
+              "model": "ACE-Step 1.5 · Turbo",
+              "timestamp": 1795356516.372038,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_36ff92db3ce04890/track_06_the_pale_moon_of_november/e623aee0-e8ea-ceb9-77dc-b3848e891afc.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_36ff92db3ce04890/track_06_the_pale_moon_of_november/e623aee0-e8ea-ceb9-77dc-b3848e891afc.flac"
+                }
+              ],
+              "filename": "e623aee0-e8ea-ceb9-77dc-b3848e891afc"
+            },
+            {
+              "id": "studio_batch_36ff92db3ce04890/track_06_the_pale_moon_of_november/2",
+              "model": "ACE-Step 1.5 · Turbo",
+              "timestamp": 1795356516.372038,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_36ff92db3ce04890/track_06_the_pale_moon_of_november/6392bfa5-ce1b-907c-493f-d66d86b0b38b.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_36ff92db3ce04890/track_06_the_pale_moon_of_november/6392bfa5-ce1b-907c-493f-d66d86b0b38b.flac"
+                }
+              ],
+              "filename": "6392bfa5-ce1b-907c-493f-d66d86b0b38b"
+            },
+            {
+              "id": "studio_batch_36ff92db3ce04890/track_06_the_pale_moon_of_november/3",
+              "model": "ACE-Step 1.5 · Turbo",
+              "timestamp": 1795356516.372038,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_36ff92db3ce04890/track_06_the_pale_moon_of_november/9c558337-e64b-826e-9dd3-2c86a3707996.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_36ff92db3ce04890/track_06_the_pale_moon_of_november/9c558337-e64b-826e-9dd3-2c86a3707996.flac"
+                }
+              ],
+              "filename": "9c558337-e64b-826e-9dd3-2c86a3707996"
+            }
+          ]
+        },
+        {
+          "id": "seven_dances_for_the_changing_moon/track_07_dancing_among_the_bare_trees/1589bd0bd51ff1e5",
+          "title": "Track 07 Dancing Among The Bare Trees",
+          "order": 7,
+          "prompt": "Spiritual organic ambient dance instrumental, 88 BPM, 4/4, D Dorian mode. Airy shakuhachi flute, delicate koto plucks, warm analog synthesizer pads, deep rounded bass and soft frame drums. Clear repeating flute motif, precise plucked rhythm, deep hypnotic bass groove, restrained percussion, quiet determined energy, no vocals.",
+          "recordings": [
+            {
+              "id": "studio_batch_36ff92db3ce04890/track_07_dancing_among_the_bare_trees/1",
+              "model": "ACE-Step 1.5 · Turbo",
+              "timestamp": 1795356516.372038,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_36ff92db3ce04890/track_07_dancing_among_the_bare_trees/cd82881e-ffb3-efab-1198-3d14f38f9c0a.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_36ff92db3ce04890/track_07_dancing_among_the_bare_trees/cd82881e-ffb3-efab-1198-3d14f38f9c0a.flac"
+                }
+              ],
+              "filename": "cd82881e-ffb3-efab-1198-3d14f38f9c0a"
+            },
+            {
+              "id": "studio_batch_36ff92db3ce04890/track_07_dancing_among_the_bare_trees/2",
+              "model": "ACE-Step 1.5 · Turbo",
+              "timestamp": 1795356516.372038,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_36ff92db3ce04890/track_07_dancing_among_the_bare_trees/68fc4208-2eaf-ef99-113b-f7a2f313d756.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_36ff92db3ce04890/track_07_dancing_among_the_bare_trees/68fc4208-2eaf-ef99-113b-f7a2f313d756.flac"
+                }
+              ],
+              "filename": "68fc4208-2eaf-ef99-113b-f7a2f313d756"
+            },
+            {
+              "id": "studio_batch_36ff92db3ce04890/track_07_dancing_among_the_bare_trees/3",
+              "model": "ACE-Step 1.5 · Turbo",
+              "timestamp": 1795356516.372038,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_36ff92db3ce04890/track_07_dancing_among_the_bare_trees/543097b2-eeaf-4590-3740-4c71dbc2efea.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_36ff92db3ce04890/track_07_dancing_among_the_bare_trees/543097b2-eeaf-4590-3740-4c71dbc2efea.flac"
+                }
+              ],
+              "filename": "543097b2-eeaf-4590-3740-4c71dbc2efea"
+            }
+          ]
+        },
+        {
+          "id": "seven_dances_for_the_changing_moon/track_08_the_first_full_moon_on_snow/f90e195ace2bc064",
+          "title": "Track 08 The First Full Moon On Snow",
+          "order": 8,
+          "prompt": "Spiritual organic ambient dance instrumental, 88 BPM, 4/4, D Dorian mode. Airy shakuhachi flute, delicate koto plucks, warm analog synthesizer pads, deep rounded bass and soft frame drums. Returning melody from the opening dance, luminous sustained harmonies, gentle layered arpeggios, steady ceremonial pulse, gradual warm crescendo and peaceful resolution, no vocals.",
+          "recordings": [
+            {
+              "id": "studio_batch_36ff92db3ce04890/track_08_the_first_full_moon_on_snow/1",
+              "model": "ACE-Step 1.5 · Turbo",
+              "timestamp": 1795356516.372038,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_36ff92db3ce04890/track_08_the_first_full_moon_on_snow/4dc45b10-4e0e-41f6-ff14-923aa5a71d2b.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_36ff92db3ce04890/track_08_the_first_full_moon_on_snow/4dc45b10-4e0e-41f6-ff14-923aa5a71d2b.flac"
+                }
+              ],
+              "filename": "4dc45b10-4e0e-41f6-ff14-923aa5a71d2b"
+            },
+            {
+              "id": "studio_batch_36ff92db3ce04890/track_08_the_first_full_moon_on_snow/2",
+              "model": "ACE-Step 1.5 · Turbo",
+              "timestamp": 1795356516.372038,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_36ff92db3ce04890/track_08_the_first_full_moon_on_snow/3c6a60ef-fd28-3756-8cf3-b7e138a9633e.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_36ff92db3ce04890/track_08_the_first_full_moon_on_snow/3c6a60ef-fd28-3756-8cf3-b7e138a9633e.flac"
+                }
+              ],
+              "filename": "3c6a60ef-fd28-3756-8cf3-b7e138a9633e"
+            },
+            {
+              "id": "studio_batch_36ff92db3ce04890/track_08_the_first_full_moon_on_snow/3",
+              "model": "ACE-Step 1.5 · Turbo",
+              "timestamp": 1795356516.372038,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_36ff92db3ce04890/track_08_the_first_full_moon_on_snow/cce8bc3c-d796-21f1-4036-57f2c05b06e3.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_36ff92db3ce04890/track_08_the_first_full_moon_on_snow/cce8bc3c-d796-21f1-4036-57f2c05b06e3.flac"
+                }
+              ],
+              "filename": "cce8bc3c-d796-21f1-4036-57f2c05b06e3"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
