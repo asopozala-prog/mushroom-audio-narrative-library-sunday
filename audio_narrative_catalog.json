@@ -974,6 +974,26 @@
                 }
               ],
               "filename": "b375d334-3a42-960d-4e5b-dfd760d94bf2"
+            },
+            {
+              "id": "studio_batch_98dba881c28149d9/track_01_batch_story/2/c6907e27-475c-5e75-03c5-cd58726e70b6.flac",
+              "model": "ACE-Step 1.5 · LM+SFT",
+              "generation_turn": 2,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio-b",
+              "route": "sft_lm",
+              "batch_size": 1,
+              "timestamp": 1795978252.492049,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_98dba881c28149d9/track_01_batch_story/variation_02/c6907e27-475c-5e75-03c5-cd58726e70b6.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_98dba881c28149d9/track_01_batch_story/variation_02/c6907e27-475c-5e75-03c5-cd58726e70b6.flac"
+                }
+              ],
+              "filename": "c6907e27-475c-5e75-03c5-cd58726e70b6"
             }
           ]
         },
@@ -1042,6 +1062,26 @@
                 }
               ],
               "filename": "baa12089-896f-d7b5-8449-6d491387ec38"
+            },
+            {
+              "id": "studio_batch_98dba881c28149d9/track_02_the_first_skin_of_ice/2/4a0fe627-3835-ff1a-6f88-d2aaf7ac9b9e.flac",
+              "model": "ACE-Step 1.5 · LM+SFT",
+              "generation_turn": 2,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio-b",
+              "route": "sft_lm",
+              "batch_size": 1,
+              "timestamp": 1795978252.492049,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_98dba881c28149d9/track_02_the_first_skin_of_ice/variation_02/4a0fe627-3835-ff1a-6f88-d2aaf7ac9b9e.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_98dba881c28149d9/track_02_the_first_skin_of_ice/variation_02/4a0fe627-3835-ff1a-6f88-d2aaf7ac9b9e.flac"
+                }
+              ],
+              "filename": "4a0fe627-3835-ff1a-6f88-d2aaf7ac9b9e"
             }
           ]
         },
@@ -1110,6 +1150,26 @@
                 }
               ],
               "filename": "123dfd43-7885-b2c1-84f6-88a1180e5544"
+            },
+            {
+              "id": "studio_batch_98dba881c28149d9/track_03_the_pale_sunday_sun/2/c79e21d4-f97f-3452-d88e-40ea01b389e6.flac",
+              "model": "ACE-Step 1.5 · LM+SFT",
+              "generation_turn": 2,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio-b",
+              "route": "sft_lm",
+              "batch_size": 1,
+              "timestamp": 1795978252.492049,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_98dba881c28149d9/track_03_the_pale_sunday_sun/variation_02/c79e21d4-f97f-3452-d88e-40ea01b389e6.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_98dba881c28149d9/track_03_the_pale_sunday_sun/variation_02/c79e21d4-f97f-3452-d88e-40ea01b389e6.flac"
+                }
+              ],
+              "filename": "c79e21d4-f97f-3452-d88e-40ea01b389e6"
             }
           ]
         },
@@ -1178,6 +1238,26 @@
                 }
               ],
               "filename": "618570e6-a4c9-310a-a294-f94edb8e02cd"
+            },
+            {
+              "id": "studio_batch_98dba881c28149d9/track_04_children_throwing_pieces_of_ice/2/619c16fe-497a-bf0f-afc4-0544cc12d92e.flac",
+              "model": "ACE-Step 1.5 · LM+SFT",
+              "generation_turn": 2,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio-b",
+              "route": "sft_lm",
+              "batch_size": 1,
+              "timestamp": 1795978252.492049,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_98dba881c28149d9/track_04_children_throwing_pieces_of_ice/variation_02/619c16fe-497a-bf0f-afc4-0544cc12d92e.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_98dba881c28149d9/track_04_children_throwing_pieces_of_ice/variation_02/619c16fe-497a-bf0f-afc4-0544cc12d92e.flac"
+                }
+              ],
+              "filename": "619c16fe-497a-bf0f-afc4-0544cc12d92e"
             }
           ]
         },
@@ -1246,6 +1326,26 @@
                 }
               ],
               "filename": "f42bffd4-48d6-569a-fff8-8196e79c5540"
+            },
+            {
+              "id": "studio_batch_98dba881c28149d9/track_05_the_lake_answers_in_glass/2/f91f0d27-28cc-5518-7f4c-37dfdcb433c6.flac",
+              "model": "ACE-Step 1.5 · LM+SFT",
+              "generation_turn": 2,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio-b",
+              "route": "sft_lm",
+              "batch_size": 1,
+              "timestamp": 1795978252.492049,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_98dba881c28149d9/track_05_the_lake_answers_in_glass/variation_02/f91f0d27-28cc-5518-7f4c-37dfdcb433c6.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_98dba881c28149d9/track_05_the_lake_answers_in_glass/variation_02/f91f0d27-28cc-5518-7f4c-37dfdcb433c6.flac"
+                }
+              ],
+              "filename": "f91f0d27-28cc-5518-7f4c-37dfdcb433c6"
             }
           ]
         },
@@ -1314,6 +1414,26 @@
                 }
               ],
               "filename": "b620c1ad-4542-65e3-5087-385243527c1f"
+            },
+            {
+              "id": "studio_batch_98dba881c28149d9/track_06_a_concert_without_musicians/2/b054656c-d878-ff12-54d8-cf8461d4b1a4.flac",
+              "model": "ACE-Step 1.5 · LM+SFT",
+              "generation_turn": 2,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio-b",
+              "route": "sft_lm",
+              "batch_size": 1,
+              "timestamp": 1795978252.492049,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_98dba881c28149d9/track_06_a_concert_without_musicians/variation_02/b054656c-d878-ff12-54d8-cf8461d4b1a4.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_98dba881c28149d9/track_06_a_concert_without_musicians/variation_02/b054656c-d878-ff12-54d8-cf8461d4b1a4.flac"
+                }
+              ],
+              "filename": "b054656c-d878-ff12-54d8-cf8461d4b1a4"
             }
           ]
         },
@@ -1382,6 +1502,26 @@
                 }
               ],
               "filename": "c9f3d8a1-139b-d365-2229-26d3a97ecb0e"
+            },
+            {
+              "id": "studio_batch_98dba881c28149d9/track_07_the_last_sunday_before_winter/2/56bb9719-e3f4-9b77-655c-efc2edc35bf8.flac",
+              "model": "ACE-Step 1.5 · LM+SFT",
+              "generation_turn": 2,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio-b",
+              "route": "sft_lm",
+              "batch_size": 1,
+              "timestamp": 1795978252.492049,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_98dba881c28149d9/track_07_the_last_sunday_before_winter/variation_02/56bb9719-e3f4-9b77-655c-efc2edc35bf8.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_98dba881c28149d9/track_07_the_last_sunday_before_winter/variation_02/56bb9719-e3f4-9b77-655c-efc2edc35bf8.flac"
+                }
+              ],
+              "filename": "56bb9719-e3f4-9b77-655c-efc2edc35bf8"
             }
           ]
         }
