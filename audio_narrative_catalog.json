@@ -1946,6 +1946,557 @@
           ]
         }
       ]
+    },
+    {
+      "id": "santa_postcard_part_two_the_question_of_wanting",
+      "title": "Santa Postcard Part Two The Question Of Wanting",
+      "description": "Another day, Santa tells the human that the poorest family he visited gave him a considerable amount of cash hidden inside a cigarette box, a gift that leaves him completely bewildered. In the Santa Claus universe, numbers do not exist as a concept, and money has no meaning, so the human explains that modern people use it to buy things they want. Santa replies that he does not go shopping, and when asked what he wants instead, he can only say that he wishes to stop being Santa Claus and delivering gifts. Then comes a question nobody has ever asked him: what would he want to become or do after leaving that duty behind? For the first time, Santa discovers that wanting might mean more than escaping something, and he asks for time to think.",
+      "scenes": [
+        {
+          "id": "santa_postcard_part_two_the_question_of_wanting/track_01_batch_story/5562aa4aeae98c73",
+          "title": "Track 01 Batch Story",
+          "order": 1,
+          "prompt": "Another day, Santa tells the human that the poorest family he visited gave him a considerable amount of cash hidden inside a cigarette box, a gift that leaves him completely bewildered. In the Santa Claus universe, numbers do not exist as a concept, and money has no meaning, so the human explains that modern people use it to buy things they want. Santa replies that he does not go shopping, and when asked what he wants instead, he can only say that he wishes to stop being Santa Claus and delivering gifts. Then comes a question nobody has ever asked him: what would he want to become or do after leaving that duty behind? For the first time, Santa discovers that wanting might mean more than escaping something, and he asks for time to think.",
+          "recordings": [
+            {
+              "id": "studio_batch_2e181312633e4d1d/track_01_batch_story/1/81ee10a7-1cd7-152f-ec90-5160c11c8337.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1797155111.201977,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_2e181312633e4d1d/track_01_batch_story/variation_01/81ee10a7-1cd7-152f-ec90-5160c11c8337.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_2e181312633e4d1d/track_01_batch_story/variation_01/81ee10a7-1cd7-152f-ec90-5160c11c8337.flac"
+                }
+              ],
+              "filename": "81ee10a7-1cd7-152f-ec90-5160c11c8337"
+            },
+            {
+              "id": "studio_batch_2e181312633e4d1d/track_01_batch_story/1/e691b9db-4850-2c80-30f9-b7c9d45bc5a4.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1797155111.201977,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_2e181312633e4d1d/track_01_batch_story/variation_01/e691b9db-4850-2c80-30f9-b7c9d45bc5a4.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_2e181312633e4d1d/track_01_batch_story/variation_01/e691b9db-4850-2c80-30f9-b7c9d45bc5a4.flac"
+                }
+              ],
+              "filename": "e691b9db-4850-2c80-30f9-b7c9d45bc5a4"
+            },
+            {
+              "id": "studio_batch_2e181312633e4d1d/track_01_batch_story/1/65dd6c3b-3e0d-76cc-acc2-9460a029e63f.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1797155111.201977,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_2e181312633e4d1d/track_01_batch_story/variation_01/65dd6c3b-3e0d-76cc-acc2-9460a029e63f.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_2e181312633e4d1d/track_01_batch_story/variation_01/65dd6c3b-3e0d-76cc-acc2-9460a029e63f.flac"
+                }
+              ],
+              "filename": "65dd6c3b-3e0d-76cc-acc2-9460a029e63f"
+            }
+          ]
+        },
+        {
+          "id": "santa_postcard_part_two_the_question_of_wanting/track_02_the_cigarette_box_from_the_poorest_family/bdd71c62afd333c7",
+          "title": "Track 02 The Cigarette Box From The Poorest Family",
+          "order": 2,
+          "prompt": "Tender ambient electronic chamber instrumental, 60 BPM, intimate electric piano, warm solo cello and soft analog synthesizer pads. Gentle descending melody, rich suspended minor seventh harmonies, delicate harmonic movement, spacious natural reverberation, restrained emotional warmth, no percussion, no vocals.",
+          "recordings": [
+            {
+              "id": "studio_batch_2e181312633e4d1d/track_02_the_cigarette_box_from_the_poorest_family/1/7b538656-6c27-064e-c66b-6a46bda04752.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1797155111.201977,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_2e181312633e4d1d/track_02_the_cigarette_box_from_the_poorest_family/variation_01/7b538656-6c27-064e-c66b-6a46bda04752.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_2e181312633e4d1d/track_02_the_cigarette_box_from_the_poorest_family/variation_01/7b538656-6c27-064e-c66b-6a46bda04752.flac"
+                }
+              ],
+              "filename": "7b538656-6c27-064e-c66b-6a46bda04752"
+            },
+            {
+              "id": "studio_batch_2e181312633e4d1d/track_02_the_cigarette_box_from_the_poorest_family/1/2ddb4b80-d7e3-5db6-328f-c9ed4b5df6b5.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1797155111.201977,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_2e181312633e4d1d/track_02_the_cigarette_box_from_the_poorest_family/variation_01/2ddb4b80-d7e3-5db6-328f-c9ed4b5df6b5.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_2e181312633e4d1d/track_02_the_cigarette_box_from_the_poorest_family/variation_01/2ddb4b80-d7e3-5db6-328f-c9ed4b5df6b5.flac"
+                }
+              ],
+              "filename": "2ddb4b80-d7e3-5db6-328f-c9ed4b5df6b5"
+            },
+            {
+              "id": "studio_batch_2e181312633e4d1d/track_02_the_cigarette_box_from_the_poorest_family/1/ff670607-4904-97b3-2642-ff8eab2e14aa.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1797155111.201977,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_2e181312633e4d1d/track_02_the_cigarette_box_from_the_poorest_family/variation_01/ff670607-4904-97b3-2642-ff8eab2e14aa.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_2e181312633e4d1d/track_02_the_cigarette_box_from_the_poorest_family/variation_01/ff670607-4904-97b3-2642-ff8eab2e14aa.flac"
+                }
+              ],
+              "filename": "ff670607-4904-97b3-2642-ff8eab2e14aa"
+            }
+          ]
+        },
+        {
+          "id": "santa_postcard_part_two_the_question_of_wanting/track_03_a_universe_without_numbers/33309b08b0b17645",
+          "title": "Track 03 A Universe Without Numbers",
+          "order": 3,
+          "prompt": "Deep mysterious ambient electronic instrumental, 56 BPM, resonant synthesizer drones, warm sustained pads and distant glass harmonics. Sparse three-note melodic fragments without a pronounced rhythmic pattern, slowly shifting modal harmonies, seamless overlapping textures, no drums, no sharp transients, no vocals.",
+          "recordings": [
+            {
+              "id": "studio_batch_2e181312633e4d1d/track_03_a_universe_without_numbers/1/58a09ea8-3d5c-20e7-ac2d-5e54b1804039.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1797155111.201977,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_2e181312633e4d1d/track_03_a_universe_without_numbers/variation_01/58a09ea8-3d5c-20e7-ac2d-5e54b1804039.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_2e181312633e4d1d/track_03_a_universe_without_numbers/variation_01/58a09ea8-3d5c-20e7-ac2d-5e54b1804039.flac"
+                }
+              ],
+              "filename": "58a09ea8-3d5c-20e7-ac2d-5e54b1804039"
+            },
+            {
+              "id": "studio_batch_2e181312633e4d1d/track_03_a_universe_without_numbers/1/4a020cbe-3453-72cd-7859-5dd349a31b74.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1797155111.201977,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_2e181312633e4d1d/track_03_a_universe_without_numbers/variation_01/4a020cbe-3453-72cd-7859-5dd349a31b74.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_2e181312633e4d1d/track_03_a_universe_without_numbers/variation_01/4a020cbe-3453-72cd-7859-5dd349a31b74.flac"
+                }
+              ],
+              "filename": "4a020cbe-3453-72cd-7859-5dd349a31b74"
+            },
+            {
+              "id": "studio_batch_2e181312633e4d1d/track_03_a_universe_without_numbers/1/61e01412-5a0e-2da3-a8aa-792655253c22.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1797155111.201977,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_2e181312633e4d1d/track_03_a_universe_without_numbers/variation_01/61e01412-5a0e-2da3-a8aa-792655253c22.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_2e181312633e4d1d/track_03_a_universe_without_numbers/variation_01/61e01412-5a0e-2da3-a8aa-792655253c22.flac"
+                }
+              ],
+              "filename": "61e01412-5a0e-2da3-a8aa-792655253c22"
+            }
+          ]
+        },
+        {
+          "id": "santa_postcard_part_two_the_question_of_wanting/track_04_money_for_a_santa_who_never_shops/729067f674d6d20f",
+          "title": "Track 04 Money For A Santa Who Never Shops",
+          "order": 4,
+          "prompt": "Whimsical contemplative ambient electronic instrumental, 66 BPM, soft electric piano, rounded analog synthesizer lead and delicate bell harmonics. Short curious melodic phrases, subtle chromatic changes, warm major seventh harmonies with unresolved endings, gentle continuous movement, no percussion, no vocals.",
+          "recordings": [
+            {
+              "id": "studio_batch_2e181312633e4d1d/track_04_money_for_a_santa_who_never_shops/1/c49446d6-3457-2437-2a8e-99607505f91e.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1797155111.201977,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_2e181312633e4d1d/track_04_money_for_a_santa_who_never_shops/variation_01/c49446d6-3457-2437-2a8e-99607505f91e.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_2e181312633e4d1d/track_04_money_for_a_santa_who_never_shops/variation_01/c49446d6-3457-2437-2a8e-99607505f91e.flac"
+                }
+              ],
+              "filename": "c49446d6-3457-2437-2a8e-99607505f91e"
+            },
+            {
+              "id": "studio_batch_2e181312633e4d1d/track_04_money_for_a_santa_who_never_shops/1/28f13e4b-3b0e-79b8-dc6f-d4ba06ef6c06.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1797155111.201977,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_2e181312633e4d1d/track_04_money_for_a_santa_who_never_shops/variation_01/28f13e4b-3b0e-79b8-dc6f-d4ba06ef6c06.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_2e181312633e4d1d/track_04_money_for_a_santa_who_never_shops/variation_01/28f13e4b-3b0e-79b8-dc6f-d4ba06ef6c06.flac"
+                }
+              ],
+              "filename": "28f13e4b-3b0e-79b8-dc6f-d4ba06ef6c06"
+            },
+            {
+              "id": "studio_batch_2e181312633e4d1d/track_04_money_for_a_santa_who_never_shops/1/7aae550d-84a1-f0c1-0d21-ee3f6d2798ca.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1797155111.201977,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_2e181312633e4d1d/track_04_money_for_a_santa_who_never_shops/variation_01/7aae550d-84a1-f0c1-0d21-ee3f6d2798ca.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_2e181312633e4d1d/track_04_money_for_a_santa_who_never_shops/variation_01/7aae550d-84a1-f0c1-0d21-ee3f6d2798ca.flac"
+                }
+              ],
+              "filename": "7aae550d-84a1-f0c1-0d21-ee3f6d2798ca"
+            }
+          ]
+        },
+        {
+          "id": "santa_postcard_part_two_the_question_of_wanting/track_05_i_want_to_stop_being_santa_claus/355c003a5d67f706",
+          "title": "Track 05 I Want To Stop Being Santa Claus",
+          "order": 5,
+          "prompt": "Melancholic ambient electronic chamber instrumental, 58 BPM, expressive solo cello, deep warm synthesizer drones and slowly evolving analog pads. Long descending cello melody, suspended minor harmonies, gradual restrained emotional expansion, spacious resonant decay, no drums, no abrupt attacks, no vocals.",
+          "recordings": [
+            {
+              "id": "studio_batch_2e181312633e4d1d/track_05_i_want_to_stop_being_santa_claus/1/6e67f04e-af29-cdf5-92fe-f46e3b3ceac0.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1797155111.201977,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_2e181312633e4d1d/track_05_i_want_to_stop_being_santa_claus/variation_01/6e67f04e-af29-cdf5-92fe-f46e3b3ceac0.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_2e181312633e4d1d/track_05_i_want_to_stop_being_santa_claus/variation_01/6e67f04e-af29-cdf5-92fe-f46e3b3ceac0.flac"
+                }
+              ],
+              "filename": "6e67f04e-af29-cdf5-92fe-f46e3b3ceac0"
+            },
+            {
+              "id": "studio_batch_2e181312633e4d1d/track_05_i_want_to_stop_being_santa_claus/1/410a37cd-a7eb-69f2-9c2f-24a2e06d543c.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1797155111.201977,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_2e181312633e4d1d/track_05_i_want_to_stop_being_santa_claus/variation_01/410a37cd-a7eb-69f2-9c2f-24a2e06d543c.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_2e181312633e4d1d/track_05_i_want_to_stop_being_santa_claus/variation_01/410a37cd-a7eb-69f2-9c2f-24a2e06d543c.flac"
+                }
+              ],
+              "filename": "410a37cd-a7eb-69f2-9c2f-24a2e06d543c"
+            },
+            {
+              "id": "studio_batch_2e181312633e4d1d/track_05_i_want_to_stop_being_santa_claus/1/35a15d99-3044-2070-7346-aea99fe14a9b.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1797155111.201977,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_2e181312633e4d1d/track_05_i_want_to_stop_being_santa_claus/variation_01/35a15d99-3044-2070-7346-aea99fe14a9b.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_2e181312633e4d1d/track_05_i_want_to_stop_being_santa_claus/variation_01/35a15d99-3044-2070-7346-aea99fe14a9b.flac"
+                }
+              ],
+              "filename": "35a15d99-3044-2070-7346-aea99fe14a9b"
+            }
+          ]
+        },
+        {
+          "id": "santa_postcard_part_two_the_question_of_wanting/track_06_what_would_you_want_to_become/55be6c88cca9ab65",
+          "title": "Track 06 What Would You Want To Become",
+          "order": 6,
+          "prompt": "Luminous melodic ambient electronic instrumental, 64 BPM, expressive soft analog synthesizer lead, intimate electric piano and deep sustained pads. A hesitant three-note motif gradually develops into a longer ascending melody, suspended minor harmonies opening into major seventh chords, gentle radiant crescendo, no percussion, no vocals.",
+          "recordings": [
+            {
+              "id": "studio_batch_2e181312633e4d1d/track_06_what_would_you_want_to_become/1/6511eb71-ef40-5a14-e9c7-20cba836ed6e.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1797155111.201977,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_2e181312633e4d1d/track_06_what_would_you_want_to_become/variation_01/6511eb71-ef40-5a14-e9c7-20cba836ed6e.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_2e181312633e4d1d/track_06_what_would_you_want_to_become/variation_01/6511eb71-ef40-5a14-e9c7-20cba836ed6e.flac"
+                }
+              ],
+              "filename": "6511eb71-ef40-5a14-e9c7-20cba836ed6e"
+            },
+            {
+              "id": "studio_batch_2e181312633e4d1d/track_06_what_would_you_want_to_become/1/a449c1c3-4371-116e-dbf7-198da6239a07.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1797155111.201977,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_2e181312633e4d1d/track_06_what_would_you_want_to_become/variation_01/a449c1c3-4371-116e-dbf7-198da6239a07.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_2e181312633e4d1d/track_06_what_would_you_want_to_become/variation_01/a449c1c3-4371-116e-dbf7-198da6239a07.flac"
+                }
+              ],
+              "filename": "a449c1c3-4371-116e-dbf7-198da6239a07"
+            },
+            {
+              "id": "studio_batch_2e181312633e4d1d/track_06_what_would_you_want_to_become/1/0b7ef824-beff-a660-9a37-26e2009e9a04.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1797155111.201977,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_2e181312633e4d1d/track_06_what_would_you_want_to_become/variation_01/0b7ef824-beff-a660-9a37-26e2009e9a04.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_2e181312633e4d1d/track_06_what_would_you_want_to_become/variation_01/0b7ef824-beff-a660-9a37-26e2009e9a04.flac"
+                }
+              ],
+              "filename": "0b7ef824-beff-a660-9a37-26e2009e9a04"
+            }
+          ]
+        },
+        {
+          "id": "santa_postcard_part_two_the_question_of_wanting/track_07_a_question_from_an_unknown_world/b4036fd63c9d5010",
+          "title": "Track 07 A Question From An Unknown World",
+          "order": 7,
+          "prompt": "Atmospheric ambient electronic instrumental, 60 BPM, deep resonant synthesizer drones, distant crystalline harmonics and warm evolving pads. Sparse ascending melodic gestures separated by long resonant spaces, unresolved suspended harmonies, subtle gradual changes in tonal color, no drums, no sharp attacks, no vocals.",
+          "recordings": [
+            {
+              "id": "studio_batch_2e181312633e4d1d/track_07_a_question_from_an_unknown_world/1/222fbe00-9b07-c4ca-e5e0-3369f3846244.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1797155111.201977,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_2e181312633e4d1d/track_07_a_question_from_an_unknown_world/variation_01/222fbe00-9b07-c4ca-e5e0-3369f3846244.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_2e181312633e4d1d/track_07_a_question_from_an_unknown_world/variation_01/222fbe00-9b07-c4ca-e5e0-3369f3846244.flac"
+                }
+              ],
+              "filename": "222fbe00-9b07-c4ca-e5e0-3369f3846244"
+            },
+            {
+              "id": "studio_batch_2e181312633e4d1d/track_07_a_question_from_an_unknown_world/1/cac0af62-26af-c0a1-1b68-5dd2ae9dc383.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1797155111.201977,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_2e181312633e4d1d/track_07_a_question_from_an_unknown_world/variation_01/cac0af62-26af-c0a1-1b68-5dd2ae9dc383.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_2e181312633e4d1d/track_07_a_question_from_an_unknown_world/variation_01/cac0af62-26af-c0a1-1b68-5dd2ae9dc383.flac"
+                }
+              ],
+              "filename": "cac0af62-26af-c0a1-1b68-5dd2ae9dc383"
+            },
+            {
+              "id": "studio_batch_2e181312633e4d1d/track_07_a_question_from_an_unknown_world/1/d2daf6b2-46b2-59d4-a386-b03cd03e764a.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1797155111.201977,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_2e181312633e4d1d/track_07_a_question_from_an_unknown_world/variation_01/d2daf6b2-46b2-59d4-a386-b03cd03e764a.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_2e181312633e4d1d/track_07_a_question_from_an_unknown_world/variation_01/d2daf6b2-46b2-59d4-a386-b03cd03e764a.flac"
+                }
+              ],
+              "filename": "d2daf6b2-46b2-59d4-a386-b03cd03e764a"
+            }
+          ]
+        },
+        {
+          "id": "santa_postcard_part_two_the_question_of_wanting/track_08_take_your_time_santa_claus/c8741126da362c09",
+          "title": "Track 08 Take Your Time Santa Claus",
+          "order": 8,
+          "prompt": "Tender luminous ambient electronic chamber instrumental, 62 BPM, intimate electric piano, warm solo cello, delicate glass harmonics and sustained analog pads. Patient repeating four-note melody, gentle minor-to-major harmonic movement, spacious natural reverb, long peaceful decrescendo, no percussion, no vocals.",
+          "recordings": [
+            {
+              "id": "studio_batch_2e181312633e4d1d/track_08_take_your_time_santa_claus/1/5b452323-004a-3c11-0d17-f39ef0ea7495.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1797155111.201977,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_2e181312633e4d1d/track_08_take_your_time_santa_claus/variation_01/5b452323-004a-3c11-0d17-f39ef0ea7495.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_2e181312633e4d1d/track_08_take_your_time_santa_claus/variation_01/5b452323-004a-3c11-0d17-f39ef0ea7495.flac"
+                }
+              ],
+              "filename": "5b452323-004a-3c11-0d17-f39ef0ea7495"
+            },
+            {
+              "id": "studio_batch_2e181312633e4d1d/track_08_take_your_time_santa_claus/1/1c3b6c8b-5dd7-f8d6-a40a-466e1928b6cd.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1797155111.201977,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_2e181312633e4d1d/track_08_take_your_time_santa_claus/variation_01/1c3b6c8b-5dd7-f8d6-a40a-466e1928b6cd.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_2e181312633e4d1d/track_08_take_your_time_santa_claus/variation_01/1c3b6c8b-5dd7-f8d6-a40a-466e1928b6cd.flac"
+                }
+              ],
+              "filename": "1c3b6c8b-5dd7-f8d6-a40a-466e1928b6cd"
+            },
+            {
+              "id": "studio_batch_2e181312633e4d1d/track_08_take_your_time_santa_claus/1/d8875f15-197e-f0b2-c07e-9ee6d6dfdff5.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1797155111.201977,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_2e181312633e4d1d/track_08_take_your_time_santa_claus/variation_01/d8875f15-197e-f0b2-c07e-9ee6d6dfdff5.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-sunday/main/studio_batch_2e181312633e4d1d/track_08_take_your_time_santa_claus/variation_01/d8875f15-197e-f0b2-c07e-9ee6d6dfdff5.flac"
+                }
+              ],
+              "filename": "d8875f15-197e-f0b2-c07e-9ee6d6dfdff5"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
